@@ -25,4 +25,4 @@ Covers `.py`, `.pyi` and `.pyw`. Disable the plugin to get Orca's own Python col
 
 ## License
 
-MIT. The grammar is copied unchanged from [microsoft/vscode](https://github.com/microsoft/vscode/tree/main/extensions/python/syntaxes) (MIT, originally [MagicPython](https://github.com/MagicStack/MagicPython)); see `THIRD-PARTY-NOTICES.md`.
+MIT. The grammar is taken from [microsoft/vscode](https://github.com/microsoft/vscode/tree/main/extensions/python/syntaxes) (MIT, originally [MagicPython](https://github.com/MagicStack/MagicPython)); with a few scope names renamed for Orca; see `THIRD-PARTY-NOTICES.md`.

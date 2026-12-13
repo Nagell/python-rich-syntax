@@ -1,8 +1,10 @@
 # Third-party notices
 
-`MagicPython.tmLanguage.json` is copied unchanged from the Visual Studio Code repository
+`MagicPython.tmLanguage.json` is taken from the Visual Studio Code repository
 (https://github.com/microsoft/vscode/tree/main/extensions/python/syntaxes), which takes it from
-MagicPython (https://github.com/MagicStack/MagicPython).
+MagicPython (https://github.com/MagicStack/MagicPython). Modified: a few scope names are renamed
+so Orca maps them to its token kinds (docstrings to comments, function calls to functions,
+attributes to attribute names, `self`/`cls` to predefined variables, `None`/`True`/`False` to constants).
 
 MIT License. Copyright (c) Microsoft Corporation. Copyright (c) 2015-present MagicStack Inc.
 
