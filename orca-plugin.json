@@ -27,7 +27,21 @@
   "license": "MIT",
   "icon": "images/icon.png",
   "cover": {
-    "path": "images/cover.png",
-    "alt": "The same Python code side by side: Orca built-in highlighting on the left, Python Rich Syntax on the right"
-  }
+    "path": "images/cover.jpg",
+    "alt": "Python Rich Syntax title next to a Python file highlighted in Orca"
+  },
+  "screenshots": [
+    {
+      "path": "images/editors.jpg",
+      "alt": "Two Python files in Orca with functions, types, attributes and parameters in distinct colors",
+      "caption": "Two Python files with Python Rich Syntax and Dimmed Graphite",
+      "theme": "dark"
+    },
+    {
+      "path": "images/compare.png",
+      "alt": "The same Python code with Orca built-in highlighting on the left and Python Rich Syntax on the right",
+      "caption": "Orca built-in versus Python Rich Syntax",
+      "theme": "dark"
+    }
+  ]
 }

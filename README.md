@@ -47,6 +47,8 @@
 <!-- ABOUT THE PROJECT -->
 ## About The Project
 
+![Cover](images/cover.jpg)
+
 Orca's built-in Python highlighting knows keywords, strings, numbers, comments and a handful of built-in names. Everything else is just "a name": a function call, a class, an attribute and a local variable all look the same, which makes larger files surprisingly hard to scan.
 
 This plugin replaces it with MagicPython, the TextMate grammar VS Code uses for Python, adapted to Orca. Orca collapses TextMate scopes into a small set of token kinds, so the grammar's scopes are renamed to land in kinds a theme can color, and one rule is added for class names.
