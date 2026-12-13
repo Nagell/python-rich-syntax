@@ -330,6 +330,9 @@
      "include": "#function-call"
     },
     {
+     "include": "#pascal-type"
+    },
+    {
      "include": "#builtin-functions"
     },
     {
@@ -386,7 +389,8 @@
     },
     {
      "comment": "Tokenize identifiers to help linters",
-     "match": "(?x) \\b ([[:alpha:]_]\\w*) \\b"
+     "match": "(?x) \\b ([[:alpha:]_]\\w*) \\b",
+     "name": "variable.other.readwrite.python"
     }
    ]
   },
@@ -1605,6 +1609,10 @@
    "patterns": [
     {
      "include": "#builtin-possible-callables"
+    },
+    {
+     "name": "entity.name.type.pascal.python",
+     "match": "(?x) \\b (_*[[:upper:]][[:alnum:]]*[[:lower:]][[:alnum:]_]*) \\b"
     },
     {
      "comment": "Some color schemas support meta.function-call.generic scope",
@@ -4208,6 +4216,11 @@
      "match": "(\\w)"
     }
    ]
+  },
+  "pascal-type": {
+   "comment": "Orca addition: CapWords names are classes by PEP 8 convention",
+   "name": "entity.name.type.pascal.python",
+   "match": "(?x) \\b (?<!\\.) (_*[[:upper:]][[:alnum:]]*[[:lower:]][[:alnum:]_]*) \\b"
   }
  }
 }
