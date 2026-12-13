@@ -21,8 +21,8 @@ are renamed so each construct lands in a kind that themes can color:
 - a backslash at the end of a line inside a string to an escape
 - plain names, also in subscripts and f-string placeholders, to variables
 
-Added: a CapWords rule (`Depot`, `Annahmen`) that tags those names as types, used as a bare name,
-in subscripts and as a call name (`Depot(...)`, `pd.DataFrame(...)`).
+Added: a CapWords rule (`MyClass`, `OrderedDict`) that tags those names as types, used as a bare name,
+in subscripts and as a call name (`MyClass(...)`, `pd.DataFrame(...)`).
 
 ## Language configuration
 
