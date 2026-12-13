@@ -1,13 +1,36 @@
 # Third-party notices
 
-`MagicPython.tmLanguage.json` is taken from the Visual Studio Code repository
-(https://github.com/microsoft/vscode/tree/main/extensions/python/syntaxes), which takes it from
-MagicPython (https://github.com/MagicStack/MagicPython). Modified: a few scope names are renamed
-so Orca maps them to its token kinds (docstrings to comments, function calls to functions,
-attributes to attribute names, `self`/`cls` to predefined variables, `None`/`True`/`False` to constants), plain names to variables, and one
-rule is added that tags CapWords names (`Depot`, `Annahmen`) as types.
+## MagicPython grammar
 
-MIT License. Copyright (c) Microsoft Corporation. Copyright (c) 2015-present MagicStack Inc.
+`syntaxes/MagicPython.tmLanguage.json` is MagicPython
+(https://github.com/MagicStack/MagicPython, commit 7d0f2b22, as shipped in the Visual Studio
+Code repository under `extensions/python/syntaxes`). Copyright (c) 2015-present MagicStack Inc.
+MIT License, text below.
+
+Modified for Orca, which collapses TextMate scopes into a small set of token kinds. Scope names
+are renamed so each construct lands in a kind that themes can color:
+
+- docstrings to comments
+- function call names to functions, decorators to annotations
+- attributes after a dot to attribute names
+- `self` and `cls` to predefined variables
+- `None`, `True`, `False`, `NotImplemented` and `...` from `constant.language` to `constant`
+- f-string placeholder braces to operators
+- number prefixes and suffixes (`0x`, `j`) to numbers, string prefixes (`r`, `f`, `b`) to strings
+- raw strings (`r"..."`) from regular expressions to strings
+- a backslash at the end of a line inside a string to an escape
+- plain names, also in subscripts and f-string placeholders, to variables
+
+Added: a CapWords rule (`Depot`, `Annahmen`) that tags those names as types, used as a bare name,
+in subscripts and as a call name (`Depot(...)`, `pd.DataFrame(...)`).
+
+## Language configuration
+
+`syntaxes/language-configuration.json` is based on Visual Studio Code's
+`extensions/python/language-configuration.json`. Copyright (c) Microsoft Corporation. MIT License,
+same text below.
+
+## MIT License
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
 associated documentation files (the "Software"), to deal in the Software without restriction,

@@ -1,12 +1,12 @@
 # Python Rich Syntax
 
-Full Python highlighting for Orca. Orca's built-in Python colors know keywords, strings, numbers and comments, and everything else is just "a name" - `d.wert`, `range(...)`, `self` and your own functions all look the same. This plugin swaps in the TextMate grammar VS Code uses (MagicPython), so each of these gets its own scope:
+Full Python highlighting for Orca. Orca's built-in Python colors know keywords, strings, numbers, comments and a few built-in names, and everything else is just "a name" - `d.wert`, `Depot`, `zufallspfad(...)` and your own variables all look the same. This plugin swaps in the TextMate grammar VS Code uses (MagicPython), adapted to Orca, so each of these gets its own color:
 
-- function definitions and calls
+- function definitions and calls, class names and CapWords types
 - parameters and keyword arguments
 - attributes (`.wert`)
 - `self` and `cls`
-- built-ins (`print`, `len`, `range`)
+- built-ins (`print`, `len`, `range`), in the function color: Orca puts them in the same token kind
 - decorators, f-string placeholders, docstrings, `CONSTANTS`
 
 How it looks depends on your theme. Themes that only style the basics show little difference, while [Dimmed Graphite](https://github.com/Nagell/dimmed-graphite) styles all of the above.
@@ -25,4 +25,4 @@ Covers `.py`, `.pyi` and `.pyw`. Disable the plugin to get Orca's own Python col
 
 ## License
 
-MIT. The grammar is taken from [microsoft/vscode](https://github.com/microsoft/vscode/tree/main/extensions/python/syntaxes) (MIT, originally [MagicPython](https://github.com/MagicStack/MagicPython)); with a few scope names renamed for Orca; see `THIRD-PARTY-NOTICES.md`.
+MIT. The grammar is taken from [microsoft/vscode](https://github.com/microsoft/vscode/tree/main/extensions/python/syntaxes) (MIT, originally [MagicPython](https://github.com/MagicStack/MagicPython)); with scope names adapted to Orca; see `THIRD-PARTY-NOTICES.md` for every change.

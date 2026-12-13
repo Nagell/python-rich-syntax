@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "id": "python-rich-syntax",
   "name": "Python Rich Syntax",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Full Python highlighting from VS Code's MagicPython grammar: functions, calls, parameters, attributes, self, decorators, f-strings and docstrings each get their own scope.",
   "engines": {
     "orca": ">=1.4.246"
