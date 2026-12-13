@@ -24,5 +24,10 @@
       }
     ]
   },
-  "license": "MIT"
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "cover": {
+    "path": "images/cover.png",
+    "alt": "The same Python code side by side: Orca built-in highlighting on the left, Python Rich Syntax on the right"
+  }
 }
